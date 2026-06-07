@@ -1,12 +1,13 @@
 {
   "app_name": "Git Regular Exam App",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "security": {
     "debug": false,
-    "allow_insecure_login": false
+    "allow_insecure_login": false,
+    "password_min_length": 8
   },
   "features": {
-    "auth": false,
+    "auth": true,
     "dashboard": false
   }
 }
