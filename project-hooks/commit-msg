@@ -1,0 +1,15 @@
+#!/bin/sh
+
+commit_msg_file="$1"
+commit_msg=$(cat "$commit_msg_file")
+
+pattern='^TASK-[0-9]+: .+'
+
+if ! echo "$commit_msg" | grep -Eq "$pattern"; then
+  echo "Invalid commit message format."
+  echo "Required format: TASK-123: Your commit message"
+  exit 1
+fi
+
+echo "Commit message format is valid."
+exit 0
