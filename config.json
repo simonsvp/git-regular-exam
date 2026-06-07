@@ -1,6 +1,6 @@
 {
   "app_name": "Git Regular Exam App",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "security": {
     "debug": false,
     "allow_insecure_login": false,
@@ -8,6 +8,10 @@
   },
   "features": {
     "auth": true,
-    "dashboard": false
+    "dashboard": true
+  },
+  "ui": {
+    "theme": "light",
+    "show_dashboard_cards": true
   }
 }
